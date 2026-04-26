@@ -1,0 +1,58 @@
+.home_container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+    padding: 20px;
+}
+
+.card {
+    background-color: var(--gray-2);
+    border: 1px solid var(--gray-3);
+    border-radius: 12px;
+    padding: 40px;
+    text-align: center;
+    max-width: 600px;
+    width: 100%;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+    color: var(--gray-9);
+    font-size: 2.5rem;
+    margin-bottom: 16px;
+    font-weight: 700;
+}
+
+.description {
+    color: var(--gray-7);
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: var(--gray-5);
+    font-size: 1rem;
+    margin-bottom: 24px;
+}
+
+.github_link {
+    margin-top: 20px;
+}
+
+.github_btn {
+    display: inline-block;
+    background-color: var(--primary);
+    color: var(--white);
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+}
+
+.github_btn:hover {
+    color: var(--gray-9);
+    background-color: var(--primary-hover);
+}

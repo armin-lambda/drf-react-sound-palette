@@ -1,0 +1,83 @@
+:root {
+  /* Gray Scale (Light to Dark) */
+  --gray-1: #f3f4f6;  /* Very Light (For very subtle backgrounds) */
+  --gray-2: #e5e7eb;  /* Light (For card backgrounds or hover states) */
+  --gray-3: #d1d5db;  /* Light-Medium (For dividers and borders) */
+  --gray-4: #9ca3af;  /* Medium (For disabled or secondary text) */
+  --gray-5: #6b7280;  /* Medium-Dark (For regular text) */
+  --gray-6: #4b5563;  /* Dark (For headings) */
+  --gray-7: #374151;  /* Very Dark (For primary text) */
+  --gray-8: #1f2937;  /* Darkest (For main background) */
+  --gray-9: #111827;  /* Absolute Black (For headers or footers) */
+
+  /* Accent Colors */
+  --primary: #1db954; /* Green (For primary buttons and links) */
+  --primary-hover: #1ed760; /* Lighter Green for hover states */
+  
+  --danger: #e11d48; /* Red (For delete buttons or errors) */
+  --warning: #f59e0b; /* Orange (For warnings) */
+  
+  --white: #ffffff;
+  --black: #000000;
+}
+
+
+@font-face {
+    font-family: 'apple_chancery';
+    src: url('../fonts/apple_chancery.ttf');
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: var(--gray-1);
+}
+
+a {
+    text-decoration: none;
+    transition: 0.2s;
+    color: blue;
+}
+
+a:hover {
+    color: darkblue;
+}
+
+input {
+    outline: none;
+    transition: 0.2s;
+}
+
+
+.page-layout {
+    max-width: 1000px;
+    margin: 1rem auto;
+    padding: 0 1rem;
+}
+
+.content-primary {
+    margin: 2rem 0;
+}
+
+
+.state-box {
+    width: fit-content;
+    margin: 1rem auto;
+    padding: 1rem;
+    border: 1px solid var(--gray-3);
+    border-radius: 4px;
+    background-color: var(--gray-2);
+}
+
+
+@media (max-width: 400px) {    
+    .state-box {
+        padding: 0.5rem;
+    }
+}

@@ -1,0 +1,24 @@
+.site_header {
+    margin-bottom: 2rem;
+    padding: 1rem 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    border-bottom: 2px solid var(--gray-4);
+}
+
+.site_header_link {
+    font-size: 1.1rem;
+    color: var(--gray-5);
+}
+
+.site_header_link:hover {
+    color: var(--gray-9);
+}
+
+
+@media (max-width: 400px) {
+    .site_header_link {
+        font-size: 1rem;
+    }
+}

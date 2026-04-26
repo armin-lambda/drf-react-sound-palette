@@ -1,0 +1,67 @@
+.music_view {
+    margin-bottom: 3rem;
+    display: flex;
+    gap: 1rem;
+}
+
+.music_info {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.music_img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border: 2px solid var(--gray-4);
+    border-radius: 4px;
+}
+
+.music_name {
+    font-family: "apple_chancery";
+    font-size: 1.5rem;
+}
+
+.artist_name {
+    width: fit-content;
+    color: var(--gray-5);
+}
+
+.artist_name:hover {
+    color: var(--gray-8);
+}
+
+.music_controls {
+    width: 100%;
+    height: 2rem;
+    border: 2px solid var(--gray-4);
+    border-radius: 4px;
+    background-color: var(--gray-1);
+}
+
+.title_box {
+    width: fit-content;
+    margin: 1rem 0;
+    border-bottom: 2px solid var(--gray-5);
+    font-size: 1.3rem;
+    color: var(--gray-6);
+}
+
+
+@media (max-width: 400px) {
+    .music_view {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .music_img {
+        width: 100%;
+        height: 250px;
+    }
+    
+    .music_info {
+        align-items: center;
+    }
+}
