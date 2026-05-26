@@ -31,3 +31,9 @@ npm start
 
 1. Access the Django admin panel at `http://localhost:8000/admin/` using your superuser credentials to manage content.
 2. Access the React application at `http://localhost:3000`.
+
+![Project Image](images_for_github/home.png)
+![Project Image](images_for_github/artist_list.png)
+![Project Image](images_for_github/artist_detail.png)
+![Project Image](images_for_github/music_list.png)
+![Project Image](images_for_github/music_detail.png)
